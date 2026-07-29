@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PSaora Arielah— Développeur Web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVIGATION — barre d'onglets façon éditeur ===== -->
+<header class="tabbar">
+  <div class="tabbar-inner">
+    <a href="#top" class="logo-group">
+      <span class="nav-avatar">
+        <img src="assets/profile.jpg" alt="">
+        <span class="status-dot" aria-label="Disponible pour de nouveaux projets"></span>
+      </span>
+      <span class="logo">~/portfolio</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="tabs" id="tabs">
+      <a href="#about" class="tab"><span class="dot"></span>about</a>
+      <a href="#projects" class="tab"><span class="dot"></span>projects</a>
+      <a href="#skills" class="tab"><span class="dot"></span>skills</a>
+      <a href="#contact" class="tab"><span class="dot"></span>contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO — fenêtre d'éditeur ===== -->
+  <section class="hero">
+    <div class="editor-window fade-up" style="--delay: 0s">
+      <div class="editor-chrome">
+        <span class="chrome-dot red"></span>
+        <span class="chrome-dot yellow"></span>
+        <span class="chrome-dot green"></span>
+        <span class="chrome-filename">hero</span>
+      </div>
+      <div class="editor-body">
+        <pre class="code-block"><span class="ln">1</span><span class="c-comment">// à propos de moi</span>
+<span class="ln">2</span><span class="c-key">const</span> <span class="c-var">developpeur</span> <span class="c-op">=</span> <span class="c-punc">{</span>
+<span class="ln">3</span>  <span class="c-prop">nom</span><span class="c-punc">:</span> <span class="c-str">"ROVANIAIKO Saora Arielah"</span><span class="c-punc">,</span>
+<span class="ln">4</span>  <span class="c-prop">role</span><span class="c-punc">:</span> <span class="c-str">"Développeur Web Full-Stack"</span><span class="c-punc">,</span>
+<span class="ln">5</span>  <span class="c-prop">basé</span><span class="c-punc">:</span> <span class="c-str">"Tuléar, Madagascar"</span><span class="c-punc">,</span>
+<span class="ln">6</span>  <span class="c-prop">dispo</span><span class="c-punc">:</span> <span class="c-bool">true</span><span class="c-punc">,</span>
+<span class="ln">7</span><span class="c-punc">};</span><span class="cursor"></span></pre>
+      </div>
+    </div>
+    <h1 class="hero-title fade-up" style="--delay: 0.12s">Je construis des interfaces web rapides, claires et soignées.</h1>
+    <p class="hero-sub fade-up" style="--delay: 0.22s">Du prototype au déploiement, je m'occupe du front comme du back — avec une attention particulière portée aux détails qui font la différence.</p>
+    <div class="hero-actions fade-up" style="--delay: 0.32s">
+      <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+      <a href="#contact" class="btn btn-ghost">Me contacter</a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section reveal">
+    <div class="section-head">
+      <span class="gutter">01</span>
+      <h2>about<span class="accent"></span></h2>
+    </div>
+    <div class="section-body two-col about-layout">
+      <div class="avatar-glow">
+        <div class="photo-frame">
+          <div class="editor-chrome">
+            <span class="chrome-dot red"></span>
+            <span class="chrome-dot yellow"></span>
+            <span class="chrome-dot green"></span>
+            <span class="chrome-filename">profile</span>
+          </div>
+          <img src="assets/profile.jpg" alt="Photo de profil" class="profile-img">
+        </div>
+      </div>
+      <div>
+        <p>
+          Développeur web depuis plusieurs années, je conçois des produits numériques
+          en portant une attention égale à la performance, à l'accessibilité et à la
+          clarté du code. J'aime autant résoudre un problème d'architecture backend
+          que peaufiner une micro-interaction côté front.
+        </p>
+        <p>
+          Curieuse par nature, je passe régulièrement du temps à explorer de nouveaux
+          outils et à contribuer à des projets open source. Ce portfolio lui-même est
+          volontairement simple : du HTML et du CSS, sans framework, pour montrer que
+          les fondations comptent.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section reveal">
+    <div class="section-head">
+      <span class="gutter">02</span>
+      <h2>projects<span class="accent"></span></h2>
+    </div>
+
+    <div class="file-grid file-grid-2">
+
+      <article class="file-card">
+        <div class="file-card-head">
+          <span class="ext ext-tsx">.tsx</span>
+          <h3>Suivi de dépenses</h3>
+        </div>
+        <p>Application pour catégoriser ses dépenses et visualiser son budget
+        mensuel sous forme de graphiques. Données persistées localement,
+        formulaires validés et export CSV.</p>
+        <ul class="tags">
+          <li>React</li><li>TypeScript</li><li>Chart.js</li>
+        </ul>
+        <div class="file-card-links">
+          <a href="#" class="link">→ démo</a>
+          <a href="#" class="link">→ code</a>
+        </div>
+      </article>
+
+      <article class="file-card">
+        <div class="file-card-head">
+          <span class="ext ext-py">.py</span>
+          <h3>API de gestion de tâches</h3>
+        </div>
+        <p>API REST pour créer des tâches, les assigner et suivre leur
+        avancement. Authentification par token, base de données relationnelle
+        et documentation interactive auto-générée.</p>
+        <ul class="tags">
+          <li>Python</li><li>FastAPI</li><li>PostgreSQL</li>
+        </ul>
+        <div class="file-card-links">
+          <a href="#" class="link">→ démo</a>
+          <a href="#" class="link">→ code</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section reveal">
+    <div class="section-head">
+      <span class="gutter">03</span>
+      <h2>skills<span class="accent"></span></h2>
+    </div>
+
+    <div class="imports">
+      <p class="import-line">
+        <span class="c-key">import</span> <span class="c-punc">{</span> <span class="c-var">HTML</span><span class="c-punc">,</span> <span class="c-var">CSS</span><span class="c-punc">,</span> <span class="c-var">JavaScript</span><span class="c-punc">,</span> <span class="c-var">React</span> <span class="c-punc">}</span> <span class="c-key">from</span> <span class="c-str">"frontend"</span><span class="c-punc">;</span>
+      </p>
+      <p class="import-line">
+        <span class="c-key">import</span> <span class="c-punc">{</span> <span class="c-var">Node</span><span class="c-punc">,</span> <span class="c-var">Express</span><span class="c-punc">,</span> <span class="c-var">PostgreSQL</span> <span class="c-punc">}</span> <span class="c-key">from</span> <span class="c-str">"backend"</span><span class="c-punc">;</span>
+      </p>
+      <p class="import-line">
+        <span class="c-key">import</span> <span class="c-punc">{</span> <span class="c-var">Git</span><span class="c-punc">,</span> <span class="c-var">Docker</span><span class="c-punc">,</span> <span class="c-var">Figma</span> <span class="c-punc">}</span> <span class="c-key">from</span> <span class="c-str">"outils"</span><span class="c-punc">;</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact-section reveal">
+    <div class="section-head">
+      <span class="gutter">04</span>
+      <h2>contact<span class="accent"></span></h2>
+    </div>
+
+    <div class="terminal">
+      <div class="editor-chrome">
+        <span class="chrome-dot red"></span>
+        <span class="chrome-dot yellow"></span>
+        <span class="chrome-dot green"></span>
+        <span class="chrome-filename">contact.sh</span>
+      </div>
+      <div class="terminal-body">
+        <p><span class="prompt">$</span> échangeons sur votre prochain projet<span class="cursor"></span></p>
+        <p class="terminal-line"><span class="prompt">›</span> email &nbsp;<a href="mailto:contact@example.com">rovaniaikosaoraarielah.com</a></p>
+        <p class="terminal-line"><span class="prompt">›</span> github &nbsp;<a href="#" target="_blank" rel="noopener">github.com/Arielah-dev</a></p>
+        <p class="terminal-line"><span class="prompt">›</span> linkedin&nbsp;<a href="#" target="_blank" rel="noopener">linkedin.com/</a></p>
+        <p class="terminal-line"><span class="prompt">›</span> facebook&nbsp;<a href="https://facebook.com/atsui_ikagi" target="_blank" rel="noopener">facebook.com/atsui_ikagi</a></p>
+        <p class="terminal-line"><span class="prompt">›</span> instagram&nbsp;<a href="https://instagram.com/addict_2yu" target="_blank" rel="noopener">instagram.com/addict_2yu</a></p>
+        <p class="terminal-line"><span class="prompt">›</span> whatsapp&nbsp;<a href="https://wa.me/0389257985" target="_blank" rel="noopener">wa.me/0389257985</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 Prénom Nom — construit avec HTML &amp; CSS, sans framework.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
